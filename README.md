@@ -97,4 +97,4 @@ payroll_system/
 
 ---
 
-*Developed as part of Cooperative Education (สหกิจศึกษา) portfolio — PHP + MySQL*
+*Payroll Management System บริษัท นิว ไอเดีย สเตเบิล จำกัด (New Idea Stable Co., Ltd.) | 2566 – 2567 ตำแหน่ง: นักพัฒนาระบบ (Freelance Developer / Intern) โปรเจกต์: ระบบจัดการเงินเดือน (Payroll Management System) *
